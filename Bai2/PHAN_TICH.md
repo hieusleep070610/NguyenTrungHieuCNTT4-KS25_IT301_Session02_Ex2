@@ -56,7 +56,7 @@ Tốn thêm n lần bộ nhớ
 
 | Chức năng | Big-O thời gian | Lý do |
 |---|---|---|
-|1. Xem kho sách |O(n) |Phải duyệt qua toàn bộ $n$ đầu sách để in từng dòng và tính tổng số đầu sách, tổng số cuốn, tổng trị giá. |
-|2. Nhập sách   |O(n)  |Tìm kiếm tuyến tính qua tối đa $n$ đầu sách để kiểm tra mã sách đã tồn tại hay chưa   |
+|1. Xem kho sách |O(n) |Phải duyệt qua toàn bộ n đầu sách để in từng dòng và tính tổng số đầu sách, tổng số cuốn, tổng trị giá. |
+|2. Nhập sách   |O(n)  |Tìm kiếm tuyến tính qua tối đa n đầu sách để kiểm tra mã sách đã tồn tại hay chưa   |
 |3. Bán sách|O(n)|Tìm kiếm mã sách trong danh sách kho có n phần tử tốn O(n); việc kiểm tra tồn và trừ số lượng tốn O(1).|
-|4.Top 3 sách tồn nhiều nhất|O(n log n)|Sắp xếp danh sách $n$ phần tử bằng Timsort |
+|4.Top 3 sách tồn nhiều nhất|O(n log n)|Sắp xếp danh sách n phần tử bằng Timsort |
